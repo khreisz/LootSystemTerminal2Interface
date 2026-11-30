@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Zaid Khreis">
+    <title>Dungeon Loot System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dungeon Loot System</h1>
+    </header>
+
+    <main>
+        <form id="lootForm" novalidate>
+            <h2>Add Loot</h2>
+
+            <div class="field">
+                <label for="lootName">Loot Name:</label>
+                <input type="text" id="lootName">
+            </div>
+
+            <div class="field">
+                <label for="lootValue">Loot Value:</label>
+                <input type="number" id="lootValue" step="any">
+            </div>
+
+            <button type="submit" id="addLootButton">
+                Add Loot
+            </button>
+        </form>
+
+        <p id="validationMessage" class="message"></p>
+
+        <h2>Loot Collected</h2>
+        <ul id="lootList"></ul>
+
+        <h2>Total Loot Value</h2>
+        <p id="totalValue">0</p>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
